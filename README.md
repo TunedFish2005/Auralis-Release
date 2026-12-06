@@ -32,7 +32,3 @@ Downloads and online lyric lookup need an internet connection. You can also atta
 | **Room and SharedPreferences** | Keep the local library, playlists, download records, and app settings on the device. |
 | **WorkManager and yt-dlp** | Queue downloads and resolve supported YouTube links on Android. WorkManager manages background work and retries. |
 | **Android audio analysis and Canvas** | Read audio peaks and frequency bands to animate effects behind the player controls. |
-
-## For developers
-
-See [Auralis-Code](https://github.com/TunedFish2005/Auralis-Code) for the Android source and build instructions.
