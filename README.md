@@ -5,6 +5,9 @@ Auralis is an offline music player for **Android 8.0 and later**. Bring your own
 <p>
   <img src="docs/screenshots/Now_Playing_Page.png" alt="Auralis Now Playing with demo artwork, a waveform, and playback controls" width="1000">
 </p>
+<p>
+  <img src="docs/screenshots/2.gif" alt="Auralis Now Playing with demo artwork, a waveform, and playback controls" width="1000">
+</p>
 
 ## What you can do
 
@@ -16,6 +19,9 @@ Auralis is an offline music player for **Android 8.0 and later**. Bring your own
 
 <p>
   <img src="docs/screenshots/Lyrics.png" alt="Auralis Now Playing with demo artwork, a waveform, and playback controls" width="1000">
+</p>
+<p>
+  <img src="docs/screenshots/1.gif" alt="Auralis Now Playing with demo artwork, a waveform, and playback controls" width="1000">
 </p>
 
 ## Get started
