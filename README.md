@@ -3,7 +3,7 @@
 Auralis is an offline music player for **Android 8.0 and later**. Bring your own music, organize it into playlists, and listen with your screen off. Your library lives on your phone, and imported audio plays without an internet connection.
 
 <p>
-  <img src="docs/screenshots/Now_Playing_Page.png" alt="Auralis Now Playing with demo artwork, a waveform, and playback controls" width="500">
+  <img src="docs/screenshots/Now_Playing_Page.png" alt="Auralis Now Playing with demo artwork, a waveform, and playback controls" width="1000">
 </p>
 
 ## What you can do
@@ -15,7 +15,7 @@ Auralis is an offline music player for **Android 8.0 and later**. Bring your own
 - **Save audio for offline listening.** Use direct HTTPS audio links or supported, authorized YouTube links. For a playlist link, preview it and choose the tracks you want. On-device downloading is the default.
 
 <p>
-  <img src="docs/screenshots/Lyrics.png" alt="Auralis Now Playing with demo artwork, a waveform, and playback controls" width="500">
+  <img src="docs/screenshots/Lyrics.png" alt="Auralis Now Playing with demo artwork, a waveform, and playback controls" width="1000">
 </p>
 
 ## Get started
