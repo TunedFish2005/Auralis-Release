@@ -1,43 +1,34 @@
 # Auralis
 
-Auralis is an offline music player for **Android 8.0 and later**. Bring your own music, organize it into playlists, and listen with your screen off. Your library lives on your phone, and imported audio plays without an internet connection.
+Auralis is an offline music player for **Android 8.0 and later**. Bring your music library with you, listen with the screen off, and make Now Playing your own with lyrics and visuals that react to the music.
+
+[Download the latest signed APK](https://github.com/TunedFish2005/Auralis-Release/releases/latest) · [Browse releases](https://github.com/TunedFish2005/Auralis-Release/releases)
 
 <p>
-  <img src="docs/screenshots/Now_Playing_Page.png" alt="Auralis Now Playing with demo artwork, a waveform, and playback controls" width="1000">
-</p>
-<p>
-  <img src="docs/screenshots/1.gif" alt="Auralis Now Playing with demo artwork, a waveform, and playback controls" width="1000">
+  <img src="docs/screenshots/Now_Playing_Page.png" alt="Auralis Now Playing screen with demo artwork, waveform, and playback controls" width="300">
+  <img src="docs/screenshots/Lyrics.png" alt="Auralis lyrics view" width="300">
 </p>
 
-## What you can do
+## Features
 
-- **Build your library.** Import audio files or a folder, find songs with offline search, and revisit favorites and recently played tracks.
-- **Make playlists.** Create and rename playlists, select multiple songs, and shuffle a playlist.
-- **Keep listening in the background.** Use the mini-player, notification controls, or lock-screen controls. Open Now Playing to seek on the waveform or view the queue and lyrics.
-- **Customize the player.** Choose **Pulse**, **Aurora**, or **Particles** under **Settings → Player Effects**. Each effect remembers its own colors, motion, and frequency response. Use **Simulate Beat** to try changes in the preview.
-- **Save audio for offline listening.** Use direct HTTPS audio links or supported, authorized YouTube links. For a playlist link, preview it and choose the tracks you want. On-device downloading is the default.
+- **Your music, offline.** Import individual audio files or a whole folder. Search your library, mark favorites, and revisit recently added or previously played tracks. Removing an imported song from Auralis leaves the original file in its folder.
+- **Playlists and queues.** Create, rename, and shuffle playlists. Long-press a song to select several tracks at once, or open the playback queue to see what’s next.
+- **Playback around Android.** Keep listening with the screen off. Control playback from the mini-player, notification shade, or lock screen. Swipe the mini-player to skip or go back, and use the waveform in Now Playing to seek.
+- **Lyrics in Now Playing.** Swipe up from the player to see lyrics. Look them up online or attach a local lyrics file, including timed LRC files.
+- **Music-reactive visuals.** Switch between **Pulse**, **Aurora**, and **Particles**. Each effect remembers its own settings. Tune colors, motion, and frequency response, and use **Simulate Beat** to preview the result.
+- **Background downloads.** Save audio from direct HTTPS links or supported YouTube links for content you’re authorized to download. Preview a supported playlist and choose which tracks to save. The queue handles up to three downloads at a time and retries failed transfers.
+- **In-app updates.** Check for new GitHub releases from **Settings → Software Updates**. Enable automatic checks and optional downloads, then confirm installation through Android.
 
-<p>
-  <img src="docs/screenshots/Lyrics.png" alt="Auralis Now Playing with demo artwork, a waveform, and playback controls" width="1000">
-</p>
-<p>
-  <img src="docs/screenshots/1.gif" alt="Auralis Now Playing with demo artwork, a waveform, and playback controls" width="1000">
-</p>
+[Watch demo 1](docs/screenshots/1.gif) · [Watch demo 2](docs/screenshots/2.gif)
 
 ## Get started
 
-1. Install the signed APK from the [Auralis Releases page](https://github.com/TunedFish2005/Auralis-Release/releases) when a build is available.
-2. Open Auralis and tap **+** to import audio files, choose a folder, or open **Downloads**.
-3. Find your imported tracks in **Library** and tap one to play it. Tap the mini-player to open **Now Playing**.
+1. Download and install the APK from the [latest release](https://github.com/TunedFish2005/Auralis-Release/releases/latest).
+2. Open Auralis and tap **+** to import files, choose a folder, or open Downloads.
+3. Play a track from **Library** and tap the mini-player to open **Now Playing**.
 
-Downloads and online lyric lookup need an internet connection. You can also attach a local lyrics file from Now Playing.
+Saved music plays offline. Link downloads, online lyric lookup, and software updates need an internet connection.
 
-## How it works
+## Built with
 
-| Technology | What it does |
-| --- | --- |
-| **Kotlin, Jetpack Compose, and Material 3** | Build the native Android screens, controls, and themes. |
-| **AndroidX Media3 and ExoPlayer** | Play audio through a media session so playback and system controls work in the background. |
-| **Room and SharedPreferences** | Keep the local library, playlists, download records, and app settings on the device. |
-| **WorkManager and yt-dlp** | Queue downloads and resolve supported YouTube links on Android. WorkManager manages background work and retries. |
-| **Android audio analysis and Canvas** | Read audio peaks and frequency bands to animate effects behind the player controls. |
+**Kotlin, Jetpack Compose, and Material 3** power the Android interface. **Media3 and ExoPlayer** handle playback and system media controls. **Room** stores the local library and playlists, while **WorkManager** runs background download jobs. Auralis uses **yt-dlp** to resolve supported YouTube links on-device and Android audio analysis to drive the player effects.
