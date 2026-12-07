@@ -11,7 +11,9 @@ Auralis is an offline music player with its own music downloader for **Android 8
 ## Features
 
 - **Your music, offline.** Import individual audio files or a whole folder. Search your library, mark favorites, and revisit recently added or previously played tracks. Removing an imported song from Auralis leaves the original file in its folder.
-- **Playlists and queues.** Create, rename, and shuffle playlists. Long-press a song to select several tracks at once, or open the playback queue to see what’s next.
+
+- **Download music from YouTube and YouTube Music.** Paste a supported YouTube or YouTube Music link to download audio directly on your phone for offline listening. Direct HTTPS audio links are also supported. Download only content you have permission to save. Preview a supported playlist and choose which tracks to save. The queue handles up to three downloads at a time and retries failed transfers.
+
 - **Playback around Android.** Keep listening with the screen off. Control playback from the mini-player, notification shade, or lock screen. Swipe the mini-player to skip or go back, and use the waveform in Now Playing to seek.
 
 <p>
@@ -19,9 +21,12 @@ Auralis is an offline music player with its own music downloader for **Android 8
 </p>
 
 - **Lyrics in Now Playing.** Swipe up from the player to see lyrics. Look them up online or attach a local lyrics file, including timed LRC files.
+
 - **Music-reactive visuals.** Switch between **Pulse**, **Aurora**, and **Particles**. Each effect remembers its own settings. Tune colors, motion, and frequency response, and use **Simulate Beat** to preview the result.
-- **Download music from YouTube and YouTube Music.** Paste a supported YouTube or YouTube Music link to download audio directly on your phone for offline listening. Direct HTTPS audio links are also supported. Download only content you have permission to save. Preview a supported playlist and choose which tracks to save. The queue handles up to three downloads at a time and retries failed transfers.
+
 - **In-app updates.** Check for new GitHub releases from **Settings → Software Updates**. Enable automatic checks and optional downloads, then confirm installation through Android.
+
+- **Playlists and queues.** Create, rename, and shuffle playlists. Long-press a song to select several tracks at once, or open the playback queue to see what’s next.
 
 <p>
   <img src="docs/screenshots/Lyrics.png" alt="Auralis lyrics view" width="1000">
