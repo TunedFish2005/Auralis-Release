@@ -1,6 +1,6 @@
 # Auralis
 
-Auralis is an offline music player for **Android 8.0 and later**. Bring your music library with you, listen with the screen off, and make Now Playing your own with lyrics and visuals that react to the music.
+Auralis is an offline music player with its own music downloader for **Android 8.0 and later**. Bring your music library with you, listen with the screen off, and make Now Playing your own with lyrics and visuals that react to the music.
 
 [Download the latest signed APK](https://github.com/TunedFish2005/Auralis-Release/releases/latest) · [Browse releases](https://github.com/TunedFish2005/Auralis-Release/releases)
 
@@ -20,7 +20,7 @@ Auralis is an offline music player for **Android 8.0 and later**. Bring your mus
 
 - **Lyrics in Now Playing.** Swipe up from the player to see lyrics. Look them up online or attach a local lyrics file, including timed LRC files.
 - **Music-reactive visuals.** Switch between **Pulse**, **Aurora**, and **Particles**. Each effect remembers its own settings. Tune colors, motion, and frequency response, and use **Simulate Beat** to preview the result.
-- **Background downloads.** Save audio from direct HTTPS links or supported YouTube links for content you’re authorized to download. Preview a supported playlist and choose which tracks to save. The queue handles up to three downloads at a time and retries failed transfers.
+- **Download music from YouTube and YouTube Music.** Paste a supported YouTube or YouTube Music link to download audio directly on your phone for offline listening. Direct HTTPS audio links are also supported. Download only content you have permission to save. Preview a supported playlist and choose which tracks to save. The queue handles up to three downloads at a time and retries failed transfers.
 - **In-app updates.** Check for new GitHub releases from **Settings → Software Updates**. Enable automatic checks and optional downloads, then confirm installation through Android.
 
 <p>
